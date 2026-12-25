@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://munazzarani071-ship-it.github.io/upmera-gbp-local-seo-audit-extension/sitemap.xml
